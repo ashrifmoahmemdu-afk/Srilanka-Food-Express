@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Lankan Food Express | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-utensils"></i> Lankan Food Express</h1>
+            </div>
+
+            <!-- Hamburger Menu for Mobile -->
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Navigation -->
+            <nav class="navbar" id="navbar">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="order.html">Order</a></li>
+                    <li><a href="about.html">About & Contact</a></li>
+                    <li><a href="order.html" id="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a></li>
+                    <li>
+                        <div class="theme-switch-wrapper">
+                            <label class="theme-switch" for="checkbox">
+                                <input type="checkbox" id="checkbox" />
+                                <div class="slider round">
+                                    <i class="fas fa-sun icon sun"></i>
+                                    <i class="fas fa-moon icon moon"></i>
+                                </div>
+                            </label>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="slide-up">Authentic Sri Lankan Flavors Delivered to Your Doorstep</h2>
+            <p class="fade-in">Experience the taste of paradise with our traditional recipes passed down through
+                generations</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn btn-primary">Order Now</a>
+                <a href="#featured" class="btn btn-secondary">View Menu</a>
+            </div>
+
+        </div>
+
+        <div class="audio-control">
+            <button id="music-toggle" class="music-btn">
+                <i class="fas fa-music"></i> Play Music
+            </button>
+
+            <audio id="background-music" loop>
+                <source src="media/vide.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+
+
+        <!-- Featured Foods -->
+        <section id="featured" class="featured-foods">
+            <div class="container">
+                <h2 class="section-title">Today's Specials</h2>
+                <div class="food-grid">
+                    <!-- Food items populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotional Video -->
+        <section class="promo-video">
+            <div class="container">
+                <h2 class="section-title">Experience Lankan Food</h2>
+                <div class="video-container">
+                    <video controls poster="images/hero-new.png">
+                        <source src="media/video-poster.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews (API Example) -->
+        <section id="reviews" class="reviews-section">
+            <div class="container">
+                <h2 class="section-title">Live Customer Reviews</h2>
+                <div id="reviews-container" class="reviews-grid">
+                    <div class="loading-reviews">Loading reviews...</div>
+                </div>
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button id="open-review-modal" class="btn btn-primary">
+                        <i class="fas fa-pen-fancy"></i> Write a Review
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Review Modal -->
+        <div id="review-modal" class="modal">
+            <div class="modal-content" style="max-width: 500px;">
+                <span class="close-review-modal close-modal">&times;</span>
+                <div class="modal-info" style="width: 100%;">
+                    <h2 style="margin-bottom: 1.5rem;">Share Your Experience</h2>
+                    <form id="review-form">
+                        <div class="form-group">
+                            <label for="rev-name">Your Name</label>
+                            <input type="text" id="rev-name" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="rev-rating">Rating</label>
+                            <select id="rev-rating" required
+                                style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid rgba(15, 23, 42, 0.1);">
+                                <option value="5">5 Stars - Excellent</option>
+                                <option value="4">4 Stars - Very Good</option>
+                                <option value="3">3 Stars - Good</option>
+                                <option value="2">2 Stars - Fair</option>
+                                <option value="1">1 Star - Poor</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="rev-text">Your Review</label>
+                            <textarea id="rev-text" required placeholder="Tell us what you liked (or didn't!)"
+                                style="height: 100px;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                            Submit Review
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Lankan Food Express</h3>
+                        <p>Delivering authentic Sri Lankan cuisine since 2010</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="menu.html">Menu</a></li>
+                            <li><a href="order.html">Order</a></li>
+                            <li><a href="about.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Contact Us</h3>
+                        <p><i class="fas fa-phone"></i> +94 77 123 4567</p>
+                        <p><i class="fas fa-envelope"></i> info@lankanfoodexpress.lk</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 Sri Lankan Food Express. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Notification Toast -->
+        <div id="notification" class="notification">
+            <span id="notification-text"></span>
+        </div>
+
+        <script src="script.js"></script>
+
+        <!-- Product Detail Modal -->
+        <div id="product-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="modal-body">
+                    <img id="modal-img" src="" alt="Product Image">
+                    <div class="modal-info">
+                        <h2 id="modal-title"></h2>
+                        <p id="modal-desc"></p>
+                        <div class="modal-price" id="modal-price"></div>
+                        <button id="modal-add-btn" class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+</body>
+
+</html>

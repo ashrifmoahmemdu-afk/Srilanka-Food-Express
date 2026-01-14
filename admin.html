@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Lankan Food Express</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <style>
+        .admin-container {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 2rem;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .dashboard-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            max-height: 600px;
+            overflow-y: auto;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .data-item {
+            border-bottom: 1px solid #eee;
+            padding: 1rem 0;
+        }
+
+        .data-item:last-child {
+            border-bottom: none;
+        }
+
+        .data-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .data-content p {
+            margin: 0.2rem 0;
+            font-size: 0.9rem;
+        }
+
+        .status-badge {
+            background: #FFC107;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            color: #000;
+        }
+
+        @media (max-width: 768px) {
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Reuse Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-lock"></i> Admin Dashboard</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Back to Site</a></li>
+                    <li><button onclick="location.reload()" class="btn btn-secondary">Refresh</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="admin-container">
+        <div class="dashboard-grid">
+            <!-- Orders Section -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-shopping-bag"></i> Recent Orders</h2>
+                    <span id="order-count" class="status-badge">0 Orders</span>
+                </div>
+                <div id="orders-list">
+                    <p class="text-center">Loading orders...</p>
+                </div>
+            </div>
+
+            <!-- Messages Section -->
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-envelope"></i> Customer Messages</h2>
+                    <span id="message-count" class="status-badge">0 Messages</span>
+                </div>
+                <div id="messages-list">
+                    <p class="text-center">Loading messages...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Lankan Food Express | About & Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-utensils"></i> Lankan Food Express</h1>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="navbar" id="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="order.html">Order</a></li>
+                    <li><a href="about.html" class="active">About & Contact</a></li>
+                    <li><a href="order.html" id="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-section">
+        <div class="container">
+            <h1 class="page-title">About Us</h1>
+
+            <div class="about-content">
+                <article class="about-story">
+                    <h2>Our Story</h2>
+                    <p>Founded in 2010, Lankan Food Express began as a small family kitchen in Colombo, Sri Lanka. Our
+                        founder, Mrs. Anoma Perera, started by sharing her grandmother's traditional recipes with
+                        neighbors and friends.</p>
+                    <p>Today, we've grown into Colombo's most trusted food delivery service, bringing authentic Sri
+                        Lankan flavors to thousands of happy customers. We remain family-owned and committed to
+                        preserving the rich culinary heritage of Sri Lanka.</p>
+
+                    <h2>Our Mission</h2>
+                    <p>To deliver the authentic taste of Sri Lanka with convenience, quality, and the warm hospitality
+                        that our island nation is famous for.</p>
+
+                    <h2>Our Values</h2>
+                    <ul style="list-style-type: disc; margin-left: 2rem; margin-bottom: 2rem;">
+                        <li><strong>Authenticity:</strong> Traditional recipes unchanged for generations</li>
+                        <li><strong>Quality:</strong> Fresh, locally sourced ingredients</li>
+                        <li><strong>Community:</strong> Supporting local farmers and producers</li>
+                        <li><strong>Sustainability:</strong> Eco-friendly packaging and practices</li>
+                    </ul>
+                </article>
+
+                <div class="contact-form">
+                    <h2>Contact Us</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+
+                    <div class="contact-info" style="margin-top: 2rem;">
+                        <h3>Visit Our Kitchen</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Galle Road, Colombo 03, Sri Lanka</p>
+                        <p><i class="fas fa-clock"></i> Open Daily: 8:00 AM - 10:00 PM</p>
+                        <p><i class="fas fa-phone"></i> +94 77 123 4567</p>
+                        <p><i class="fas fa-envelope"></i> info@lankanfoodexpress.lk</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lankan Food Express</h3>
+                    <p>Delivering authentic Sri Lankan cuisine since 2010</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="order.html">Order</a></li>
+                        <li><a href="about.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> +94 77 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@lankanfoodexpress.lk</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sri Lankan Food Express. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div id="notification" class="notification">
+        <span id="notification-text"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

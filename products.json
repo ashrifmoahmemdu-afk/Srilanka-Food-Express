@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "name": "Chicken Kottu",
+        "category": "kottu",
+        "price": 850,
+        "description": "Finely chopped roti mixed with chicken, vegetables, and aromatic spices",
+        "image": "images/kottu.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Beef Kottu",
+        "category": "kottu",
+        "price": 950,
+        "description": "Traditional kottu with succulent beef pieces and spicy gravy",
+        "image": "images/kottu-beef.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Rice & Curry",
+        "category": "rice",
+        "price": 650,
+        "description": "Steamed rice with 3 vegetable curries and choice of meat curry",
+        "image": "images/rice-curry.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Lamprais",
+        "category": "rice",
+        "price": 1200,
+        "description": "Dutch-influenced rice dish with meat curry wrapped in banana leaf",
+        "image": "images/lamprais.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Fish Bun",
+        "category": "short-eats",
+        "price": 180,
+        "description": "Freshly baked bun filled with spicy fish mixture",
+        "image": "images/fish-bun.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Chicken Patty",
+        "category": "short-eats",
+        "price": 200,
+        "description": "Flaky pastry filled with chicken and vegetable filling",
+        "image": "images/chicken-patty.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Spicy Chicken Burger",
+        "category": "burgers",
+        "price": 750,
+        "description": "Chicken burger with Sri Lankan spice blend and fresh veggies",
+        "image": "images/chicken-burger.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Veggie Burger",
+        "category": "burgers",
+        "price": 650,
+        "description": "Plant-based patty with local vegetable mix",
+        "image": "images/veggie-burger.jpg"
+    },
+    {
+        "id": 9,
+        "name": "King Coconut Water",
+        "category": "juices",
+        "price": 300,
+        "description": "Fresh Thambili (King Coconut) water straight from the coconut",
+        "image": "images/king-coconut.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Wood Apple Juice",
+        "category": "juices",
+        "price": 350,
+        "description": "Traditional wood apple pulp mixed with palm sugar",
+        "image": "images/wood-apple.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Egg Hopper",
+        "category": "short-eats",
+        "price": 120,
+        "description": "Crispy bowl-shaped pancake with an egg in the center",
+        "image": "images/egg-hopper.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Mango Juice",
+        "category": "juices",
+        "price": 320,
+        "description": "Fresh mango juice with a hint of lime",
+        "image": "images/mango-juice.jpg"
+    }
+]
